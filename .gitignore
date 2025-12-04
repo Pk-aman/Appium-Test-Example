@@ -1,0 +1,17 @@
+# Node modules
+node_modules/
+
+# Reports
+reports/
+
+# Screenshots
+errorShots/
+
+# Environment variables
+.env
+
+# OS files
+.DS_Store
+
+# Logs
+*.log
